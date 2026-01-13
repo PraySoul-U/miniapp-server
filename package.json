@@ -1,0 +1,23 @@
+{
+  "name": "chengyou-tianxia-server",
+  "version": "1.0.0",
+  "description": "畅游天下小程序后端服务",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["express", "mysql"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "md5": "^2.3.0",
+    "dotenv": "^16.3.1"
+  }
+  
+  
+  
+}
